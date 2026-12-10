@@ -53,10 +53,15 @@
   "npmCommand": [
     "bun"
   ],
-  "lastChangelogVersion": "1.5.2",
-  "showCacheMissNotices": true,
+  "lastChangelogVersion": "1.9.0",
   "tuiMode": "regular",
   "extensionChangelogVersions": {
-    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "42.0.0"
+    "{\"source\":\"npm:@gotgenes/pi-permission-system\",\"scope\":\"user\"}": "49.0.0"
+  },
+  "notices": {
+    "cacheMisses": true,
+    "cacheWarming": true,
+    "compactionCosts": true,
+    "reasoningDrops": true
   }
 }
