@@ -29,7 +29,7 @@
           "reasoning": true,
           "input": ["text"]
         },
-       {
+        {
           "id": "peculiar-ragdoll/Tiel-Coder-35B-A3B",
           "name": "Tiel Coder 35B-A3B",
           "contextWindow": 131072,
